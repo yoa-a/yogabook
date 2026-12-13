@@ -57,7 +57,7 @@ a black overlay over whichever half of the bottom screen is covered.
 
 - Lenovo YogaBook 9 (model 83KJ) or compatible
 - Ubuntu 24.04+ / kernel 6.x+
-- GNOME Shell 45–50 (tested on 50 / Ubuntu 26.04)
+- GNOME Shell 45–51 (tested on 51 / Ubuntu 26.10)
 - `acpid` — `sudo apt install acpid`
 - `acpica-tools` (for the initial sensor test only) — `sudo apt install acpica-tools`
 

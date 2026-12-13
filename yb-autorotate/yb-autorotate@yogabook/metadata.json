@@ -7,6 +7,6 @@
   "gettext-domain": "yb-autorotate",
   "session-modes": ["user", "unlock-dialog"],
   "shell-version": [
-    "45", "46", "47", "48", "49", "50"
+    "45", "46", "47", "48", "49", "50", "51"
   ]
 }

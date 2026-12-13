@@ -36,7 +36,7 @@ the upstream extension.
 ## Requirements
 
 - Lenovo YogaBook 9 (or any device with multiple built-in screens)
-- GNOME Shell 45–50
+- GNOME Shell 45–51
 - `iio-sensor-proxy`
 
 ---
